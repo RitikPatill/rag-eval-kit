@@ -1,5 +1,9 @@
 # RAG Eval Kit
 
+
+> **Video walkthrough:** https://youtu.be/3TzutJ0CQn8
+> **60-second overview:** https://youtu.be/b1tIYNsD9Fw
+
 > Drop in a folder of docs, get an auto-generated Q&A benchmark, and score your RAG pipeline end-to-end in one command.
 
 <!-- TODO: replace with a 5-10 second demo gif. Record with ScreenToGif on
